@@ -1,0 +1,5 @@
+{
+  "name": "EVE Online Invention Calculator",
+  "description": "A comprehensive tool for EVE Online industrialists to calculate invention success probabilities, material requirements, and decryptor impacts for Tech II blueprint creation.",
+  "requestFramePermissions": []
+}
